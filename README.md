@@ -22,11 +22,15 @@
 ----------- LOG-------------
 1. "--oneline : 커밋 기록 한줄씩 보기"
 
------------ REMOTE --------------
+----------- CONFIG --------------
 1. "config user.name 깃새계정"
 2. "config user.email 깃허브메일"
-3. "remote set-url origin 깃경로"
-4. "remote -v : 깃허브 정보 보기"
+
+----------- REMOTE --------------
+1. "remote set-url origin 깃경로"
+2. "remote -v : 깃허브 정보 보기"
+3. "remote add origin 깃허브저장소" : 새로 만들기
+4. "remote set-url origin 깃허브저장소" : 이미 있을 때 주소만 바꾸기
 
 ---------- PUSH --------------
 1. "-u origin main : 보내면서 기본값 저장"
