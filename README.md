@@ -30,7 +30,7 @@
 
 ---------- PUSH --------------
 1. "-u origin main : 보내면서 기본값 저장"
-
+```
 "git    push     -u              origin       main"
 "       보내라  기억해(upstream)   github로     공책을"
-
+```
