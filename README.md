@@ -22,8 +22,11 @@
 2. "config user.email 깃허브메일"
 3. "remote set-url origin 깃경로"
 4. "remote -v : 깃허브 정보 보기"
+
 ---------- PUSH --------------
 1. "-u origin main : 보내면서 기본값 저장"
-2. --all : 모든 브랜치를 한번에 보내기
-2. --all : 모든 브랜치를 한번에 보내기
-2. --all : 모든 브랜치를 한번에 보내기
+
+"git    push    -u     origin       main"
+
+"       보내라  기억해   github로   공책을"
+
